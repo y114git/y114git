@@ -39,5 +39,9 @@ Passionate about creating various software, making technology accessible, and br
 ## Socials
 
 - [Telegram](https://t.me/y_maintg)
+- [Discord](https://discord.gg/2MFdvFfD9a)
+- [YouTube](https://www.youtube.com/@y114yt)
+- [TikTok](https://www.tiktok.com/@y114tiktok)
+- [X](https://x.com/y114_x)
 
 ---
